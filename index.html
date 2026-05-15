@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Congreso Internacional de Innovación Tecnológica</title>
+</head>
+<body>
+
+    <header>
+        <h1>Congreso Internacional de Innovación Tecnológica</h1>
+        <nav>
+            <ul>
+                <li><a href="#info">Información General</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#registro">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="info">
+            <article>
+                <h2>Objetivo del Evento</h2>
+                <p>Promover el intercambio de conocimientos sobre las últimas tendencias en tecnología y vida universitaria.</p>
+                <ul>
+                    <li><strong>Fecha:</strong> 25 de Octubre de 2026</li>
+                    <li><strong>Lugar:</strong> Auditorio Principal UFPSO</li>
+                    <li><strong>Público:</strong> Estudiantes, docentes e investigadores.</li>
+                </ul>
+            </article>
+
+            <aside>
+                <h3>Temas Principales</h3>
+                <p>Inteligencia Artificial, Desarrollo Web Sostenible y Ciberseguridad.</p>
+                <img src="foto1.jpg" alt="conferencia">
+                <img src="foto2.jpg" alt="estudiantes e inteligencia artificial">
+                <img src="foto3.jpg" alt="inteligencia artificial">
+            </aside>
+        </section>
+
+        <hr>
+
+        <section id="agenda">
+            <h2>Agenda del Evento</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Actividad</th>
+                        <th>Responsable</th>
+                        <th>Lugar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>08:00 AM</td>
+                        <td>Registro de participantes</td>
+                        <td>Comité Organizador</td>
+                        <td>bellas artes</td>
+                    </tr>
+                    <tr>
+                        <td>09:00 AM</td>
+                        <td>Conferencia: Futuro de la IA</td>
+                        <td>ing. espinel</td>
+                        <td>Auditorio A</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 AM</td>
+                        <td>Taller de HTML5 Avanzado</td>
+                        <td>Ing. angela</td>
+                        <td>Laboratorio 3</td>
+                    </tr>
+                    <tr>
+                        <td>02:00 PM</td>
+                        <td>Panel de Innovación Educativa</td>
+                        <td>sir. alexis</td>
+                        <td>Auditorio B</td>
+                    </tr>
+                    <tr>
+                        <td>02:00 PM</td>
+                        <td>Cierre y Conclusiones</td>
+                        <td>Decanatura</td>
+                        <td>Auditorio A</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ceupDYLNh-I?si=ZzLs3i8d2PtiefIk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       <hr>
+
+        <section id="registro">
+            <h2>Formulario de Inscripción</h2>
+            <form action="#">
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required minlength="3"><br><br>
+
+                <label for="correo">Correo:</label><br>
+                <input type="email" id="correo" name="correo" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$"><br><br>
+
+                <label for="programa">Programa académico:</label><br>
+                <input type="text" id="programa" name="programa" required><br><br>
+
+                <label for="semestre">Semestre (1-10):</label><br>
+                <input type="number" id="semestre" name="semestre" min="1" max="10" required><br><br>
+
+                <label for="tipo">Tipo de participante:</label><br>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Seleccione...</option>
+                    <option value="estudiante">Estudiante</option>
+                    <option value="investigador">investigador</option>
+                </select><br><br>
+
+                <label for="comentarios">Comentarios:</label><br>
+                <textarea id="comentarios" name="comentarios" maxlength="200"></textarea><br><br>
+
+                <button type="submit">Enviar Registro</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Evento Académico Universitario - Desarrollado para Parcial HTML5</p>
+    </footer>
+
+</body>
+</html>
